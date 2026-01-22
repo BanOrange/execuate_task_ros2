@@ -1,0 +1,6 @@
+# UpdateLastWaypoint.srv
+# 请求：新的航迹点（PoseStamped类型）
+geometry_msgs/PoseStamped new_waypoint
+---
+# 响应：是否成功
+bool success
