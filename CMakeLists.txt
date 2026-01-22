@@ -76,11 +76,6 @@ target_link_libraries(execute_task_node "${cpp_typesupport_target}")
 
 ament_export_dependencies(rosidl_default_runtime)
 
-# 安装config目录（含config.yaml）
-install(DIRECTORY launch/
-  DESTINATION share/${PROJECT_NAME}/config
-  FILES_MATCHING PATTERN "config.yaml"
-)
 
 # 安装waypoints目录（含1.yaml）
 install(DIRECTORY launch/waypoints/
